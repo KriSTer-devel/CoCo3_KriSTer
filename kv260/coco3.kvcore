@@ -1,0 +1,15 @@
+# KV260 Drop-In MiSTer Core Manifest: Coco3
+id=coco3
+name=Coco3 (MiSTer KV260)
+category=Computer
+description=Upstream MiSTer-devel Coco3 core ported to AMD Kria KV260 (URAM288 0-BRAM kit)
+bitstream=/lib/firmware/mister-coco3/mister_coco3_kv260.bit.bin
+dtbo=/lib/firmware/mister-coco3/mister_coco3_kv260.dtbo
+overlay=mister-coco3
+launcher=/usr/local/bin/kv260-hps-daemon
+args=--base 0x80000000 --core coco3
+hps_daemon=1
+hps_base=0x80000000
+config_section=coco3
+nvram_dir=/media/fat/config/nvram/coco3
+enabled=1

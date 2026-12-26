@@ -1,0 +1,23 @@
+{
+  "core_id": "coco3",
+  "krister_repo": "https://github.com/KriSTer-devel/CoCo3_KriSTer",
+  "name": "TRS-80 Color Computer 3",
+  "category": "Computer",
+  "upstream_repo": "https://github.com/MiSTer-devel/CoCo3_MiSTer.git",
+  "upstream_commit": "8b8cf72d1fb4de1d05345de8d5b92ec2d500fcd2",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_coco3_kv260.tcl",
+  "rtl_file_count": 19,
+  "pll": {
+    "vco_mhz": 1489.062,
+    "err_pct": 0.0076,
+    "mult_f": 119.125,
+    "divclk_divide": 4,
+    "clk0_divide_f": 13.0,
+    "clk1_divide": 26,
+    "clk2_divide": 52
+  },
+  "verification_status": "WIP \u2014 RTL PATCHED (VDNUM > 4 bridge width check)",
+  "hdmi_status": "WIP \u2014 queued for Vivado build"
+}

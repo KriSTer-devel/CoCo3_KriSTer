@@ -5,9 +5,9 @@ KV260 port of **TRS-80 Color Computer 3** (`coco3`) built on the [`KriSTer-devel
 ## Verification Status
 
 - **Category:** Computer
-- **Status:** **WIP — RTL PATCHED (VDNUM > 4 bridge width check)**
-- **Live HDMI Output:** WIP — queued for Vivado build
-- **Test Media:** Pending bitstream completion *(no ROMs or BIOS files are included in this repository)*
+- **Status:** **BUILT — BITSTREAM READY (AWAITING LIVE HDMI TEST)**
+- **Live HDMI Output:** 26,266 LUTs (22.4%), 51 BRAMs, 61 URAMs; pending live HDMI capture
+- **Test Media:** Pending live KV260 HDMI verification *(no ROMs or BIOS files are included in this repository)*
 - **PLL:** VCO `1489.062 MHz` (err `0.0076%`)
 
 ## Upstream Attribution

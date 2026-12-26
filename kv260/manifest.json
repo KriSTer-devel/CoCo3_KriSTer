@@ -18,6 +18,6 @@
     "clk1_divide": 26,
     "clk2_divide": 52
   },
-  "verification_status": "WIP \u2014 RTL PATCHED (VDNUM > 4 bridge width check)",
-  "hdmi_status": "WIP \u2014 queued for Vivado build"
+  "verification_status": "BUILT \u2014 BITSTREAM READY (AWAITING LIVE HDMI TEST)",
+  "hdmi_status": "26,266 LUTs (22.4%), 51 BRAMs, 61 URAMs; pending live HDMI capture"
 }

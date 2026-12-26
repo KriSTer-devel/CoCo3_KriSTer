@@ -64,7 +64,7 @@ set rtl_files [list \
   "$upstream_core_dir/rtl/rom/coco_rom_32K.vhd" \
   "$upstream_core_dir/rtl/rom/coco_rom_8K.vhd" \
   "$upstream_core_dir/rtl/rom/coco_rom_16.vhd" \
-  "$upstream_core_dir/rtl/OVO.vhd" \
+  "$repo_root/rtl/p32_OVO.vhd" \
   "$repo_root/rtl/p33_math.sv" \
 ]
 add_files -norecurse $rtl_files
